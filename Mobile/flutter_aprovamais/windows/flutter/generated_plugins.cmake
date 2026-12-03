@@ -3,16 +3,14 @@
 #
 
 list(APPEND FLUTTER_PLUGIN_LIST
-<<<<<<< HEAD
   app_links
-=======
->>>>>>> 4ceb66f27f6bd4f8fd41cc10b86553b2c3922173
   file_selector_windows
   firebase_auth
   firebase_core
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST
+  jni
 )
 
 set(PLUGIN_BUNDLED_LIBRARIES)

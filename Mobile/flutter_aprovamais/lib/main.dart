@@ -10,14 +10,10 @@ import 'ui/novasenha.dart';
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
 
 Future<void> main() async {
-<<<<<<< HEAD
   WidgetsFlutterBinding.ensureInitialized();
 
   await dotenv.load(fileName: 'assets/.env');
 
-=======
-  await dotenv.load(fileName: "assets/.env");
->>>>>>> 4ceb66f27f6bd4f8fd41cc10b86553b2c3922173
   runApp(const MyApp());
 }
 
@@ -43,7 +39,6 @@ class _MyAppState extends State<MyApp> {
 
   Future<void> _configurarLinks() async {
     try {
-      // Verifica se o aplicativo foi aberto por um link.
       final Uri? initialUri = await _appLinks.getInitialLink();
 
       if (initialUri != null) {
@@ -52,7 +47,6 @@ class _MyAppState extends State<MyApp> {
         });
       }
 
-      // Escuta links recebidos enquanto o aplicativo está aberto.
       _linkSubscription = _appLinks.uriLinkStream.listen(
         (Uri uri) {
           _abrirLink(uri);
@@ -67,7 +61,6 @@ class _MyAppState extends State<MyApp> {
   }
 
   void _abrirLink(Uri uri) {
-    // Aceita somente o link de redefinição de senha.
     if (uri.scheme != 'aprovamais' || uri.host != 'redefinir-senha') {
       return;
     }
