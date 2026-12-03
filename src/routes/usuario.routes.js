@@ -1,0 +1,31 @@
+
+const express = require("express");
+const router = express.Router();
+
+const {
+    autenticarToken,
+    autorizarNivel
+} = require("../middlewares/auth.middleware");
+
+const {
+    adicionar,
+    login,
+    loginGoogle,
+    listar,
+    buscar,
+    atualizar,
+    excluir
+} = require("../controller/usuario.controller");
+
+
+router.post("/adicionar", adicionar);
+router.post("/login", login);
+router.post("/login/google", loginGoogle);
+
+
+router.get("/listar", listar);
+router.get("/buscar/:id", buscar);
+router.put("/atualizar/:id", atualizar);
+router.delete("/excluir/:id", excluir);
+
+module.exports = router;

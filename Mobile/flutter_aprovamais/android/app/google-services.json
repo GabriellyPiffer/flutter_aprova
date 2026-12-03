@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "367263252286",
+    "project_id": "aprov-1dcfb",
+    "storage_bucket": "aprov-1dcfb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367263252286:android:7cc626f2288afa7982366f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_aprovamais"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "367263252286-3u39mho4juf4tmri3af9n68am4f61cbv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDH0aIdbdwIRifFZBZEmQDt8gUamBVEZkk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "367263252286-3u39mho4juf4tmri3af9n68am4f61cbv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "367263252286-69bstf8fmht3pdhjburmp9gu666lqq4v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "Aprova"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
